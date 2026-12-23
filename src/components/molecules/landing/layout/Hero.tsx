@@ -25,15 +25,8 @@ const Hero = () => {
 
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-              <Button
-                size="lg"
-                className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3"
-              >
-                Get Started Free
-              </Button>
-              <Button variant="outline" size="lg" className="px-8 py-3">
-                Watch Demo
-              </Button>
+              <Button>Get Started Free</Button>
+              <Button variant="outline">Watch Demo</Button>
             </div>
 
             {/* Trust Indicators */}
