@@ -41,13 +41,8 @@ const ProductSummary = () => {
             </p>
 
             <div className="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 justify-center lg:justify-start">
-              <Button
-                size="lg"
-                className="bg-blue-600 hover:bg-blue-700 w-full sm:w-auto"
-              >
-                Explore Features
-              </Button>
-              <Button variant="outline" size="lg" className="w-full sm:w-auto">
+              <Button className="w-full sm:w-auto">Explore Features</Button>
+              <Button variant="outline" className="w-full sm:w-auto">
                 View Demo
               </Button>
             </div>

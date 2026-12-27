@@ -1,6 +1,27 @@
 import { clsx, type ClassValue } from "clsx"
-import { twMerge } from "tailwind-merge"
+import { extendTailwindMerge } from "tailwind-merge"
 import qs from 'query-string'
+
+// Without these names, `text-h1 text-brand` reads as two colours and the size is dropped.
+const twMerge = extendTailwindMerge({
+  extend: {
+    theme: {
+      text: [
+        "amount-hero",
+        "amount-lg",
+        "amount",
+        "h1",
+        "h2",
+        "body",
+        "strong",
+        "small",
+        "label",
+      ],
+      radius: ["slip", "control", "pill"],
+      shadow: ["slip", "raised"],
+    },
+  },
+})
 
 export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))

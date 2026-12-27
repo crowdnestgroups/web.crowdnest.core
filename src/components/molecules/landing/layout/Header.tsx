@@ -131,7 +131,7 @@ const Header = () => {
 
           {/* Desktop CTA Button */}
           <div className="hidden md:block">
-            <Button size="sm" className="bg-blue-600 hover:bg-blue-700">
+            <Button size="sm">
               Get Started
             </Button>
           </div>
@@ -287,7 +287,7 @@ const Header = () => {
 
           {/* Mobile CTA Button */}
           <div className="pt-4">
-            <Button className="w-full bg-blue-600 hover:bg-blue-700">
+            <Button className="w-full">
               Get Started
             </Button>
           </div>

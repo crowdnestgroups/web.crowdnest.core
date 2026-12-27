@@ -14,7 +14,7 @@ const TransparencyFeed = () => {
       </div>
 
       <div className="max-w-2xl mx-auto">
-        <div className="bg-linear-to-r from-blue-600 to-purple-600 rounded-xl p-6 sm:p-8 text-white text-center">
+        <div className="on-brand bg-linear-to-r from-blue-600 to-purple-600 rounded-xl p-6 sm:p-8 text-white text-center">
           <div className="mb-6">
             <div className="w-12 h-12 sm:w-16 sm:h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
               <svg
@@ -35,10 +35,7 @@ const TransparencyFeed = () => {
             with receipts, photos, and verified updates
           </p>
 
-          <Button
-            variant="secondary"
-            className="bg-white text-blue-600 hover:bg-gray-100 w-full sm:w-auto"
-          >
+          <Button variant="outline" className="w-full sm:w-auto">
             Learn More About Transparency
           </Button>
         </div>
